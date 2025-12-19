@@ -1,0 +1,66 @@
+<div align="center">
+
+# a4b-molecule-modes
+
+A symmetry study of a fictitious 5 atoms molecule which geometry transforms like [C4v point group](http://webbdcrista2.ehu.es/#pointop).
+First, we define the symmetry operations and detail the character table. Then, we compute the different representations of the group, i.e.,
+vector, axial, mechanical and vibrational. Finally, we identity the symmetry adapted coordinates from which we build the different eigenmodes
+of our molecule: translations, rotations and vibrations.
+
+Both symmetry adapted coordinates and eigenmodes are classified by irrep. under which
+they transform. One could expect to find those in directories: `./ab4-molecule-modes/coordinates` and `./ab4-molecule-modes/modes`.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <img src="./ab4-molecule-modes/modes/A1/vib-1-A1.png" width="300" alt="A1 Vibrational Mode">
+      <br>
+    </td>
+    <td align="center">
+      <img src="./ab4-molecule-modes/modes/E/rot-1-E.png" width="300" alt="E Rotational Mode">
+      <br>
+    </td>
+    <td align="center">
+      <img src="./ab4-molecule-modes/modes/B1/vib-1-B1.png" width="300" alt="B1 Vibrational Mode">
+      <br>
+    </td>
+  </tr>
+</table>
+</div>
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+
+![LICENSE](https://img.shields.io/github/license/BCarnaval/UniTeX?color=blue&style=for-the-badge) ![release](https://img.shields.io/github/v/tag/BCarnaval/Unitex?color=%23FF7F50&style=for-the-badge)
+
+</div>
+
+# Table of contents
+
+[Requirements](#requirements)
+
+[Functionalities](#functionalities)
+
+[Todo](#todo)
+
+# Requirements
+
+A Python 3.10+ interpreter and virtual environnment. One could use the `pyproject.toml` file to automatically build an
+appropriate virtual environnement:
+```bash
+pip install -r requirements.txt
+# if using poetry:
+poetry install
+# or uv:
+uv pip sync pyproject.toml
+```
+
+# Functionalities
+
+- `./ab4-molecule-modes/ab4_molecule.py`: Matplotlib template figure of the molecule in equilibrium state.
+
+- `./ab4-molecule-modes/main.py`: Contains the mathematical implementations needed for computing/plotting eigenmodes of the molecule.
+
+# Todo
+
+- [ ] Finish the .pdf
