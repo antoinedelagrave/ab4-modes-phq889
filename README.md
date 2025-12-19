@@ -2,6 +2,8 @@
 
 # a4b-molecule-modes
 
+</div>
+
 A symmetry study of a fictitious 5 atoms molecule which geometry transforms like [C4v point group](http://webbdcrista2.ehu.es/#pointop).
 First, we define the symmetry operations and detail the character table. Then, we compute the different representations of the group, i.e.,
 vector, axial, mechanical and vibrational. Finally, we identity the symmetry adapted coordinates from which we build the different eigenmodes
@@ -14,24 +16,24 @@ they transform. One could expect to find those in directories: `./ab4-molecule-m
 <table>
   <tr>
     <td align="center">
-      <img src="./ab4-molecule-modes/modes/A1/vib-1-A1.png" width="300" alt="A1 Vibrational Mode">
+      <img src="AB4-molecule-modes/modes/A1/vib-1-A1.png" width="300">
       <br>
     </td>
     <td align="center">
-      <img src="./ab4-molecule-modes/modes/E/rot-1-E.png" width="300" alt="E Rotational Mode">
+      <img src="AB4-molecule-modes/modes/E/rot-1-E.png" width="300">
       <br>
     </td>
     <td align="center">
-      <img src="./ab4-molecule-modes/modes/B1/vib-1-B1.png" width="300" alt="B1 Vibrational Mode">
+      <img src="AB4-molecule-modes/modes/B1/vib-1-B1.png" width="300">
       <br>
     </td>
   </tr>
 </table>
 </div>
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+<div align="center">
 
-![LICENSE](https://img.shields.io/github/license/BCarnaval/UniTeX?color=blue&style=for-the-badge) ![release](https://img.shields.io/github/v/tag/BCarnaval/Unitex?color=%23FF7F50&style=for-the-badge)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![LICENSE](https://img.shields.io/github/license/antoinedelagrave/ab4-molecule-modes?color=blue&style=for-the-badge) ![release](https://img.shields.io/github/v/tag/antoinedelagrave/ab4-molecule-modes?color=%23FF7F50&style=for-the-badge)
 
 </div>
 
