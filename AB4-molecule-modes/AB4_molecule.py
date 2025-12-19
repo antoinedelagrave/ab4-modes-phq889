@@ -7,8 +7,10 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.axes import Axes
 
-a, b = 1, 1
-m_a, m_b = 7.0, 1.0
+# Choosing random values on purpose to
+# test the generality of the approach.
+a, b = 4, 1
+m_a, m_b = 2.5, 1.0
 atoms = np.array(
     [
         np.array([b, 0, 0]),  # Atom 1
