@@ -2,7 +2,7 @@
 
 import matplotlib.pyplot as plt
 import numpy as np
-from ab4_molecule import atoms, atoms_label, build_molecule, m_a, m_b
+from ab4_molecule import a, atoms, atoms_label, b, build_molecule, m_a, m_b
 from rich import print
 
 np.set_printoptions(precision=2, suppress=True)
@@ -191,6 +191,19 @@ def plot_salc_on_molecule(
             normalize=True,
             length=0.25,
         )
+
+    if type == "modes":
+        ax.plot(
+            [0],
+            [0],
+            [a * m_a / (4 * m_b + m_a)],
+            marker="H",
+            linestyle="None",
+            markersize=8,
+            markeredgecolor="#b1871b",
+            markerfacecolor="#f2dca6",
+        )
+        ax.text(0.1, 0.1, a * m_a / (4 * m_b + m_a), "Center of mass")
 
     if save:
         plt.savefig(f"./{path}/{irrep}/{save}.pdf")
@@ -434,19 +447,20 @@ if __name__ == "__main__":
     compute_center_of_mass(trans2_e, name="Tra. (E)")
 
     # Rotations
+    com_z = a * m_a / (4 * m_b + m_a)
+    alpha = com_z / b
     rot1_e = (
         salcs["E"][5]
-        - (salcs["E"][8] + salcs["E"][9])
-        - (salcs["E"][0] + salcs["E"][1])
+        + alpha * salcs["E"][0]
+        + alpha * salcs["E"][1]
+        - alpha * (4 * m_b / m_a) * (salcs["E"][8] + salcs["E"][9])
     )
+
     rot2_e = (
         salcs["E"][4]
-        + (salcs["E"][9] - salcs["E"][8])
-        + (salcs["E"][1] - salcs["E"][0])
+        + alpha * salcs["E"][0]
+        - alpha * salcs["E"][1]
+        + alpha * (4 * m_b / m_a) * (salcs["E"][9] - salcs["E"][8])
     )
-
-    plot_salc_on_molecule(rot1_e, irrep, f"rot-1-{irrep}", type="modes")
-    plot_salc_on_molecule(rot2_e, irrep, f"rot-2-{irrep}", type="modes")
-
     compute_center_of_mass(rot1_e, name="Rot. (E)")
     compute_center_of_mass(rot2_e, name="Rot. (E)")
