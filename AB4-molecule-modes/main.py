@@ -121,8 +121,8 @@ def build_mechanical_repr(operation: np.ndarray) -> np.ndarray:
 
 
 def salcs_to_coordinates(salcs: np.ndarray, print_coords: bool = False) -> np.ndarray:
-    """Returns the coordinates of the atoms according to
-    salcs output after displacement.
+    """Returns the coordinates of the atoms according to salcs output
+    after displacement.
     """
     coords_array = np.zeros(shape=(5, 3))
     for idx, (name, _) in enumerate(atoms_label.items()):

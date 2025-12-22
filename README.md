@@ -4,7 +4,7 @@
 
 </div>
 
-A symmetry study of a fictitious 5 atoms molecule which geometry transforms like [C4v point group](http://webbdcrista2.ehu.es/#pointop).
+A symmetry study of a fictitious 5 atoms molecule which geometry transforms like [C4v point group](https://cryst.ehu.es/cgi-bin/rep/programs/sam/point.py?sg=99&num=13).
 First, we define the symmetry operations and detail the character table. Then, we compute the different representations of the group, i.e.,
 vector, axial, mechanical and vibrational. Finally, we identity the symmetry adapted coordinates from which we build the different eigenmodes
 of our molecule: translations, rotations and vibrations.
