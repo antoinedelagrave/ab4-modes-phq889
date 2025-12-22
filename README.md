@@ -61,7 +61,12 @@ uv pip sync pyproject.toml
 
 - `./ab4-molecule-modes/ab4_molecule.py`: Matplotlib template figure of the molecule in equilibrium state.
 
-- `./ab4-molecule-modes/main.py`: Contains the mathematical implementations needed for computing/plotting eigenmodes of the molecule.
+- `./ab4-molecule-modes/main.py`: Contains the mathematical implementations needed for computing/plotting the representations
+and eigenmodes of the molecule.
+
+- `./ab4-molecule-modes/coordinates/`: Contains the symmetry adapted coordinates of the molecule, sorted by irrep.
+
+- `./ab4-molecule-modes/modes/`: Contains the eigenmodes (3 translations, 3 rotations and 9 vibrations) of the molecule, also sorted by irrep.
 
 # Todo
 
