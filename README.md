@@ -47,8 +47,8 @@ they transform. One could expect to find those in directories: `./ab4-molecule-m
 
 # Requirements
 
-A Python 3.10+ interpreter and virtual environnment. One could use the `pyproject.toml` file to automatically build an
-appropriate virtual environnement:
+A Python 3.10+ interpreter and virtual environnment. One could use the `pyproject.toml` or `requirements.txt`
+files to automatically build an appropriate virtual environnement using the command(s):
 ```bash
 pip install -r requirements.txt
 # if using poetry:
@@ -56,6 +56,9 @@ poetry install
 # or uv:
 uv pip sync pyproject.toml
 ```
+
+If having any issue with [poetry](https://python-poetry.org/docs/cli/#install) or
+[uv](https://docs.astral.sh/uv/concepts/projects/sync/), refer to respective official documentation.
 
 # Functionalities
 
