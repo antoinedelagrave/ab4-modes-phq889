@@ -9,8 +9,8 @@ from matplotlib.axes import Axes
 
 # Choosing random values on purpose to
 # test the generality of the approach.
-a, b = 4, 1
-m_a, m_b = 2.5, 1.0
+a, b = 1, 1
+m_a, m_b = 6.5, 1.0
 atoms = np.array(
     [
         np.array([b, 0, 0]),  # Atom 1

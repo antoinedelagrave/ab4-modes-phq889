@@ -170,9 +170,9 @@ def plot_salc_on_molecule(
     ax = build_molecule()
 
     if type == "salcs":
-        color, path = "#cd5c5c", "coordinates"
+        color, path = "#cd5c5c", "./ab4-molecule-modes/coordinates"
     elif type == "modes":
-        color, path = "#DDA0DD", "modes"
+        color, path = "#DDA0DD", "./ab4-molecule-modes/modes"
     else:
         print(f"Type of plot: {type} is invalid.")
         exit(0)
@@ -206,7 +206,7 @@ def plot_salc_on_molecule(
         ax.text(0.1, 0.1, a * m_a / (4 * m_b + m_a), "Center of mass")
 
     if save:
-        plt.savefig(f"./{path}/{irrep}/{save}.pdf")
+        plt.savefig(f"./{path}/{irrep}/{save}.pdf", bbox_inches="tight")
         return
 
     plt.show()
