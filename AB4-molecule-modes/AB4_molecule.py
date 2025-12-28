@@ -91,4 +91,4 @@ def build_molecule() -> Axes:
 
 
 if __name__ == "__main__":
-    pass
+    build_molecule()
