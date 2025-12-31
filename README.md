@@ -73,4 +73,4 @@ and eigenmodes of the molecule.
 
 # Todo
 
-- [ ] Finish the .pdf
+- [ ] Animate the modes
