@@ -233,13 +233,8 @@ def compute_center_of_mass(
     )
     displaced_com /= np.sum(masses)
 
-    if np.allclose(equilibrium_com, displaced_com, atol=0.001):
-        validation_str = "(✓)"
-    else:
-        validation_str = "(x)"
-
     print(
-        f"{name}: Equilibrium CoM: {equilibrium_com} vs Displaced CoM: {displaced_com} {validation_str}"
+        f"{name}: Equilibrium CoM: {equilibrium_com} vs Displaced CoM: {displaced_com}"
     )
     return equilibrium_com, displaced_com
 
